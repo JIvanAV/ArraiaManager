@@ -1,6 +1,6 @@
-# Arraiá Manager
+# GRUPO: José Ivan Abrantes Virgínio
 
-Sistema acadêmico em Python estruturado para gestão de eventos juninos, integrado ao MySQL e ao banco `db_ArraiaManager`.
+Arraiá Manager: Sistema acadêmico em Python estruturado para gestão de eventos juninos, integrado ao MySQL e ao banco `db_ArraiaManager` como atividade para faculdade FACISA.
 
 Módulos principais:
 
