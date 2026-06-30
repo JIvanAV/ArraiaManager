@@ -3,12 +3,16 @@
 import os
 
 
+# Criado conexão baseada no script fornecido pelo professor
+# Precisamos garantir que o host e usuário estejam corretos no mysql local.
+# Usando DB_CONFIG que o José Ivan pediu (student-style!)
 DB_CONFIG = {
     "host": os.getenv("ARRAIA_DB_HOST", "localhost"),
     "user": os.getenv("ARRAIA_DB_USER", "root"),
     "password": os.getenv("ARRAIA_DB_PASSWORD", ""),
     "database": "db_ArraiaManager",
 }
+
 
 
 def conectar():

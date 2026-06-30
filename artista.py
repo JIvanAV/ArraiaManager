@@ -11,18 +11,22 @@ def cadastrar():
     instagram = ler_texto("Instagram: ", obrigatorio=False)
 
     try:
+        # Pega a conexão lá do módulo de conexão
         conexao = conectar()
         if conexao is None:
             return
         cursor = conexao.cursor()
+        # SQL básico pra inserir artista, espero que o ID seja autoincrement
         sql = """
             INSERT INTO tb_artista (id_genero, nome, biografia, site, instagram)
             VALUES (%s, %s, %s, %s, %s)
         """
+        # Executa e commita pro banco
         cursor.execute(sql, (id_genero, nome, biografia, site, instagram))
         conexao.commit()
         print("Artista cadastrado com sucesso!")
     except Exception as erro:
+        # Se der erro aqui, provavelmente o ID do gênero tá errado
         print(f"Erro ao cadastrar artista: {erro}")
         print("Confira se o ID do gênero musical existe.")
     finally:
